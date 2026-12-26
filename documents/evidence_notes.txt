@@ -1,0 +1,9 @@
+Synthetic project evidence notes
+================================
+This demonstration uses synthetic patient records only.
+HbA1c is represented as a percentage in the synthetic observations table.
+A missing HbA1c value is unknown; it must not be interpreted as satisfying an inclusion criterion.
+A patient is labelled "potentially eligible" only when all encoded inclusion rules pass
+and no encoded exclusion rule is present. This is a software demonstration, not a
+clinical eligibility determination. A real trial requires the full approved protocol,
+clinical context, data provenance, recency rules, adjudication and qualified human review.

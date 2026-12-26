@@ -1,0 +1,50 @@
+{
+  "trial_id": "SYN-T2D-001",
+  "title": "Synthetic Type 2 Diabetes Patient Screening Demonstration",
+  "version": "1.0",
+  "purpose": "Educational prototype using entirely synthetic patient records.",
+  "inclusion_criteria": [
+    {
+      "id": "INC-01",
+      "field": "age",
+      "operator": ">=",
+      "value": 30,
+      "description": "Age at least 30 years"
+    },
+    {
+      "id": "INC-02",
+      "field": "age",
+      "operator": "<=",
+      "value": 65,
+      "description": "Age no greater than 65 years"
+    },
+    {
+      "id": "INC-03",
+      "field": "type2_diabetes",
+      "operator": "==",
+      "value": true,
+      "description": "Documented Type 2 Diabetes diagnosis"
+    },
+    {
+      "id": "INC-04",
+      "field": "hba1c",
+      "operator": ">=",
+      "value": 7.5,
+      "description": "Most recent recorded HbA1c at least 7.5%"
+    }
+  ],
+  "exclusion_criteria": [
+    {
+      "id": "EXC-01",
+      "field": "severe_renal_impairment",
+      "operator": "==",
+      "value": true,
+      "description": "Synthetic example exclusion flag: severe renal impairment"
+    }
+  ],
+  "notes": [
+    "This is a fictional protocol for software demonstration.",
+    "The example exclusion flag is not a real clinical rule or medical recommendation.",
+    "Missing data is classified as unknown, not as a pass."
+  ]
+}

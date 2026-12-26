@@ -1,0 +1,192 @@
+PATIENT,CODE,DESCRIPTION,START_DATE
+P0001,44054006,Type 2 diabetes mellitus,2020-01-15
+P0002,44054006,Type 2 diabetes mellitus,2018-01-15
+P0006,44054006,Type 2 diabetes mellitus,2022-01-15
+P0008,44054006,Type 2 diabetes mellitus,2023-01-15
+P0009,44054006,Type 2 diabetes mellitus,2021-01-15
+P0010,44054006,Type 2 diabetes mellitus,2018-01-15
+P0011,44054006,Type 2 diabetes mellitus,2025-01-15
+P0012,44054006,Type 2 diabetes mellitus,2020-01-15
+P0013,44054006,Type 2 diabetes mellitus,2024-01-15
+P0015,44054006,Type 2 diabetes mellitus,2018-01-15
+P0018,44054006,Type 2 diabetes mellitus,2021-01-15
+P0018,123456,Severe renal impairment (synthetic example),2025-03-01
+P0021,44054006,Type 2 diabetes mellitus,2021-01-15
+P0022,44054006,Type 2 diabetes mellitus,2018-01-15
+P0025,44054006,Type 2 diabetes mellitus,2023-01-15
+P0026,44054006,Type 2 diabetes mellitus,2019-01-15
+P0026,123456,Severe renal impairment (synthetic example),2025-03-01
+P0027,44054006,Type 2 diabetes mellitus,2025-01-15
+P0028,44054006,Type 2 diabetes mellitus,2025-01-15
+P0028,44054006,Hypertension,2022-05-01
+P0029,44054006,Type 2 diabetes mellitus,2025-01-15
+P0032,44054006,Type 2 diabetes mellitus,2024-01-15
+P0035,44054006,Type 2 diabetes mellitus,2022-01-15
+P0036,44054006,Type 2 diabetes mellitus,2019-01-15
+P0037,44054006,Type 2 diabetes mellitus,2022-01-15
+P0037,123456,Severe renal impairment (synthetic example),2025-03-01
+P0039,44054006,Hypertension,2022-05-01
+P0040,44054006,Hypertension,2022-05-01
+P0045,44054006,Type 2 diabetes mellitus,2018-01-15
+P0047,44054006,Type 2 diabetes mellitus,2023-01-15
+P0048,44054006,Type 2 diabetes mellitus,2023-01-15
+P0048,123456,Severe renal impairment (synthetic example),2025-03-01
+P0049,44054006,Type 2 diabetes mellitus,2021-01-15
+P0053,44054006,Type 2 diabetes mellitus,2023-01-15
+P0054,44054006,Type 2 diabetes mellitus,2023-01-15
+P0056,44054006,Type 2 diabetes mellitus,2024-01-15
+P0058,44054006,Type 2 diabetes mellitus,2025-01-15
+P0060,44054006,Type 2 diabetes mellitus,2021-01-15
+P0061,44054006,Type 2 diabetes mellitus,2024-01-15
+P0063,44054006,Type 2 diabetes mellitus,2023-01-15
+P0064,44054006,Type 2 diabetes mellitus,2018-01-15
+P0065,44054006,Type 2 diabetes mellitus,2024-01-15
+P0065,123456,Severe renal impairment (synthetic example),2025-03-01
+P0066,44054006,Type 2 diabetes mellitus,2021-01-15
+P0067,44054006,Type 2 diabetes mellitus,2018-01-15
+P0067,44054006,Hypertension,2022-05-01
+P0071,44054006,Type 2 diabetes mellitus,2022-01-15
+P0073,44054006,Hypertension,2022-05-01
+P0074,44054006,Hypertension,2022-05-01
+P0075,44054006,Type 2 diabetes mellitus,2022-01-15
+P0076,44054006,Hypertension,2022-05-01
+P0078,44054006,Type 2 diabetes mellitus,2021-01-15
+P0079,44054006,Hypertension,2022-05-01
+P0081,44054006,Type 2 diabetes mellitus,2021-01-15
+P0082,44054006,Type 2 diabetes mellitus,2025-01-15
+P0083,44054006,Type 2 diabetes mellitus,2025-01-15
+P0084,44054006,Type 2 diabetes mellitus,2022-01-15
+P0084,44054006,Hypertension,2022-05-01
+P0085,44054006,Type 2 diabetes mellitus,2018-01-15
+P0086,44054006,Type 2 diabetes mellitus,2019-01-15
+P0086,123456,Severe renal impairment (synthetic example),2025-03-01
+P0086,44054006,Hypertension,2022-05-01
+P0089,44054006,Type 2 diabetes mellitus,2019-01-15
+P0090,44054006,Type 2 diabetes mellitus,2018-01-15
+P0091,44054006,Type 2 diabetes mellitus,2021-01-15
+P0095,44054006,Type 2 diabetes mellitus,2024-01-15
+P0095,44054006,Hypertension,2022-05-01
+P0101,44054006,Type 2 diabetes mellitus,2024-01-15
+P0103,44054006,Type 2 diabetes mellitus,2022-01-15
+P0103,44054006,Hypertension,2022-05-01
+P0106,44054006,Type 2 diabetes mellitus,2025-01-15
+P0106,44054006,Hypertension,2022-05-01
+P0107,44054006,Type 2 diabetes mellitus,2022-01-15
+P0108,44054006,Type 2 diabetes mellitus,2023-01-15
+P0109,44054006,Type 2 diabetes mellitus,2024-01-15
+P0110,44054006,Type 2 diabetes mellitus,2018-01-15
+P0110,44054006,Hypertension,2022-05-01
+P0111,44054006,Type 2 diabetes mellitus,2020-01-15
+P0111,44054006,Hypertension,2022-05-01
+P0113,44054006,Hypertension,2022-05-01
+P0115,44054006,Type 2 diabetes mellitus,2022-01-15
+P0115,44054006,Hypertension,2022-05-01
+P0116,44054006,Type 2 diabetes mellitus,2020-01-15
+P0117,44054006,Type 2 diabetes mellitus,2022-01-15
+P0117,123456,Severe renal impairment (synthetic example),2025-03-01
+P0119,44054006,Type 2 diabetes mellitus,2024-01-15
+P0122,44054006,Type 2 diabetes mellitus,2021-01-15
+P0123,44054006,Type 2 diabetes mellitus,2025-01-15
+P0123,44054006,Hypertension,2022-05-01
+P0124,44054006,Type 2 diabetes mellitus,2023-01-15
+P0127,44054006,Type 2 diabetes mellitus,2025-01-15
+P0128,44054006,Type 2 diabetes mellitus,2023-01-15
+P0129,44054006,Type 2 diabetes mellitus,2018-01-15
+P0129,123456,Severe renal impairment (synthetic example),2025-03-01
+P0132,44054006,Type 2 diabetes mellitus,2023-01-15
+P0133,44054006,Type 2 diabetes mellitus,2022-01-15
+P0134,44054006,Hypertension,2022-05-01
+P0135,44054006,Type 2 diabetes mellitus,2021-01-15
+P0135,44054006,Hypertension,2022-05-01
+P0137,44054006,Type 2 diabetes mellitus,2023-01-15
+P0137,44054006,Hypertension,2022-05-01
+P0138,44054006,Type 2 diabetes mellitus,2019-01-15
+P0138,44054006,Hypertension,2022-05-01
+P0139,44054006,Type 2 diabetes mellitus,2018-01-15
+P0142,44054006,Type 2 diabetes mellitus,2024-01-15
+P0142,123456,Severe renal impairment (synthetic example),2025-03-01
+P0143,44054006,Type 2 diabetes mellitus,2025-01-15
+P0143,123456,Severe renal impairment (synthetic example),2025-03-01
+P0144,44054006,Type 2 diabetes mellitus,2019-01-15
+P0145,44054006,Type 2 diabetes mellitus,2019-01-15
+P0146,44054006,Type 2 diabetes mellitus,2021-01-15
+P0146,44054006,Hypertension,2022-05-01
+P0148,44054006,Type 2 diabetes mellitus,2022-01-15
+P0149,44054006,Type 2 diabetes mellitus,2018-01-15
+P0151,44054006,Type 2 diabetes mellitus,2019-01-15
+P0152,44054006,Type 2 diabetes mellitus,2024-01-15
+P0153,44054006,Hypertension,2022-05-01
+P0155,44054006,Type 2 diabetes mellitus,2024-01-15
+P0156,44054006,Type 2 diabetes mellitus,2025-01-15
+P0157,44054006,Type 2 diabetes mellitus,2023-01-15
+P0158,44054006,Type 2 diabetes mellitus,2024-01-15
+P0160,44054006,Type 2 diabetes mellitus,2020-01-15
+P0161,44054006,Type 2 diabetes mellitus,2025-01-15
+P0162,44054006,Type 2 diabetes mellitus,2022-01-15
+P0162,123456,Severe renal impairment (synthetic example),2025-03-01
+P0163,44054006,Type 2 diabetes mellitus,2022-01-15
+P0166,44054006,Type 2 diabetes mellitus,2025-01-15
+P0167,44054006,Hypertension,2022-05-01
+P0170,44054006,Type 2 diabetes mellitus,2024-01-15
+P0171,44054006,Type 2 diabetes mellitus,2018-01-15
+P0172,44054006,Type 2 diabetes mellitus,2022-01-15
+P0173,44054006,Type 2 diabetes mellitus,2024-01-15
+P0174,44054006,Type 2 diabetes mellitus,2021-01-15
+P0179,44054006,Type 2 diabetes mellitus,2020-01-15
+P0180,44054006,Type 2 diabetes mellitus,2023-01-15
+P0180,44054006,Hypertension,2022-05-01
+P0181,44054006,Type 2 diabetes mellitus,2025-01-15
+P0182,44054006,Type 2 diabetes mellitus,2020-01-15
+P0183,44054006,Type 2 diabetes mellitus,2024-01-15
+P0183,44054006,Hypertension,2022-05-01
+P0184,44054006,Type 2 diabetes mellitus,2020-01-15
+P0185,44054006,Type 2 diabetes mellitus,2023-01-15
+P0186,44054006,Type 2 diabetes mellitus,2024-01-15
+P0188,44054006,Type 2 diabetes mellitus,2020-01-15
+P0189,44054006,Type 2 diabetes mellitus,2021-01-15
+P0190,44054006,Type 2 diabetes mellitus,2021-01-15
+P0193,44054006,Type 2 diabetes mellitus,2020-01-15
+P0193,123456,Severe renal impairment (synthetic example),2025-03-01
+P0194,44054006,Type 2 diabetes mellitus,2025-01-15
+P0195,44054006,Type 2 diabetes mellitus,2024-01-15
+P0196,44054006,Type 2 diabetes mellitus,2023-01-15
+P0196,123456,Severe renal impairment (synthetic example),2025-03-01
+P0198,44054006,Hypertension,2022-05-01
+P0199,44054006,Type 2 diabetes mellitus,2022-01-15
+P0200,44054006,Type 2 diabetes mellitus,2025-01-15
+P0201,44054006,Type 2 diabetes mellitus,2022-01-15
+P0204,44054006,Type 2 diabetes mellitus,2025-01-15
+P0204,44054006,Hypertension,2022-05-01
+P0205,44054006,Type 2 diabetes mellitus,2020-01-15
+P0206,44054006,Type 2 diabetes mellitus,2023-01-15
+P0207,44054006,Type 2 diabetes mellitus,2022-01-15
+P0211,44054006,Type 2 diabetes mellitus,2024-01-15
+P0213,44054006,Hypertension,2022-05-01
+P0214,44054006,Type 2 diabetes mellitus,2025-01-15
+P0214,123456,Severe renal impairment (synthetic example),2025-03-01
+P0216,44054006,Type 2 diabetes mellitus,2025-01-15
+P0216,44054006,Hypertension,2022-05-01
+P0217,44054006,Type 2 diabetes mellitus,2018-01-15
+P0218,44054006,Type 2 diabetes mellitus,2022-01-15
+P0219,44054006,Type 2 diabetes mellitus,2025-01-15
+P0220,44054006,Type 2 diabetes mellitus,2023-01-15
+P0221,44054006,Type 2 diabetes mellitus,2023-01-15
+P0222,44054006,Type 2 diabetes mellitus,2022-01-15
+P0223,44054006,Type 2 diabetes mellitus,2019-01-15
+P0225,44054006,Type 2 diabetes mellitus,2024-01-15
+P0226,44054006,Type 2 diabetes mellitus,2020-01-15
+P0227,44054006,Type 2 diabetes mellitus,2023-01-15
+P0228,44054006,Type 2 diabetes mellitus,2022-01-15
+P0231,44054006,Type 2 diabetes mellitus,2024-01-15
+P0233,44054006,Type 2 diabetes mellitus,2021-01-15
+P0234,44054006,Hypertension,2022-05-01
+P0235,44054006,Type 2 diabetes mellitus,2025-01-15
+P0236,44054006,Type 2 diabetes mellitus,2018-01-15
+P0237,44054006,Hypertension,2022-05-01
+P0239,44054006,Type 2 diabetes mellitus,2019-01-15
+P0241,44054006,Type 2 diabetes mellitus,2019-01-15
+P0243,44054006,Hypertension,2022-05-01
+P0245,44054006,Type 2 diabetes mellitus,2021-01-15
+P0247,44054006,Hypertension,2022-05-01
+P0248,44054006,Type 2 diabetes mellitus,2021-01-15
+P0249,44054006,Type 2 diabetes mellitus,2025-01-15
